@@ -1,2 +1,2 @@
 # trs80m100_tcomp
-A tiny BASIC compiler for the TRS80 Model 100
+A tiny basic compiler for the TRS-80 Model 100 laptop (July 1985)
